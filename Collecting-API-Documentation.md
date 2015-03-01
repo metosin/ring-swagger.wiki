@@ -11,7 +11,7 @@ Swagger defines a [JSON Schema](https://github.com/swagger-api/swagger-spec/tree
   - See also real sample adapter from [fnhouse-swagger](https://github.com/metosin/fnhouse-swagger/blob/master/src/fnhouse/swagger2.clj) with [tests](https://github.com/metosin/fnhouse-swagger/blob/master/test/fnhouse/swagger2_test.clj)
 
 2. Create handlers for the needed Swagger artifacts:
-  - You need to server `swagger.json` via `ring.swagger.swagger2/swagger-json`: consumes the `Swagger`-schema data and outputs Swagger JSON Schema form
+  - You need to serve `swagger.json` via `ring.swagger.swagger2/swagger-json`: consumes the `Swagger`-schema data and outputs Swagger JSON Schema form
   - *(optionally)* One can also server packaged `swagger-ui` via `ring.swagger.ui/swagger-ui` (the ring handler) or `ring-swagger.ui/wrap-swagger-ui` (middleware)
 
 3. Verify that the generated Swagger JSON validates against the Swagger JSON Schema (the `Swagger` Schema is NOT 100% representation of the JSON Schema, just a pragmatic loose subset of it)
